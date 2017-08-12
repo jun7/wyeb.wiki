@@ -10,3 +10,4 @@ Following command means search selection text in urban dictionary
 
 	wyeb newselection u
 
+![](wyeb:f/https://github.com/)
