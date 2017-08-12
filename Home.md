@@ -9,5 +9,3 @@ Also 'newselection' accepts values of the search section of the conf.
 Following command means search selection text in urban dictionary
 
 	wyeb newselection u
-
-![test](wyeb:f/https://github.com/)
