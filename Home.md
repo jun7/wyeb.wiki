@@ -9,3 +9,11 @@ Also 'newselection' accepts values of the search section of the conf.
 Following command means search selection text in urban dictionary
 
 	wyeb newselection u
+
+
+### http_proxy
+If you want change it par process.
+
+	sh -c 'http_proxy=http://foo:9999/ wyeb'
+
+
