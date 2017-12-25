@@ -17,3 +17,6 @@ If you want change it par process.
 	sh -c 'http_proxy=http://foo:9999/ wyeb'
 
 
+### jscallback
+
+	wyeb "$SUFFIX" jscallback "`cat foo.js`" "sh -c 'echo \$JSRESULT'"
