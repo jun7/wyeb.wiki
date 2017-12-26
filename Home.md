@@ -20,3 +20,12 @@ If you want change it par process.
 ### jscallback
 
 	wyeb "$SUFFIX" jscallback "`cat foo.js`" "sh -c 'echo \$JSRESULT'"
+
+
+### debug
+
+	export DEBUG=1
+	make
+	...
+
+this searchs the extention ext.so in working directory.
