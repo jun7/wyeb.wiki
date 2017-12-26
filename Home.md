@@ -30,3 +30,13 @@ If you want change it par process.
 
 this searchs the extention ext.so in current working directory.
 So you don't have to install wyeb.
+
+### Updating
+main.conf's keys are added often when wyeb is updated. then
+open a wyeb's window and open conf dir.
+rename main.conf and click the wyeb's window.
+then main.conf being added new keys will be created.
+
+#### for menu dir
+rename the menudir. right click the wyeb's window.
+then copy files from renamed dir to created menu dir if you added files.
