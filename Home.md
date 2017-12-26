@@ -41,4 +41,4 @@ Then main.conf being added new keys will be created.
 
 #### for menu dir
 Rename the menudir. Right click the wyeb's window.
-Then copy files from renamed dir to created menu dir if you added files.
+Then copy files from renamed dir to created menu dir if you've added files.
