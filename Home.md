@@ -32,11 +32,13 @@ this searches the extention ext.so in current working directory.
 So you don't have to install wyeb.
 
 ### Updating
-main.conf's keys are added often when wyeb is updated. then
-open a wyeb's window and open conf dir.
-rename main.conf and click the wyeb's window.
-then main.conf being added new keys will be created.
+main.conf's keys are added often when wyeb is updated.
+Basicary lacking keys are not a problem,
+though if you want to use new keys following steps are usefull.
+Open a wyeb's window and open conf dir.
+Rename/remove main.conf and click the wyeb's window.
+Then main.conf being added new keys will be created.
 
 #### for menu dir
-rename the menudir. right click the wyeb's window.
-then copy files from renamed dir to created menu dir if you added files.
+Rename the menudir. Right click the wyeb's window.
+Then copy files from renamed dir to created menu dir if you added files.
