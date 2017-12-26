@@ -28,4 +28,5 @@ If you want change it par process.
 	make
 	...
 
-this searchs the extention ext.so in working directory.
+this searchs the extention ext.so in current working directory.
+So you don't have to install wyeb.
