@@ -21,7 +21,7 @@ If you want change it par process.
 
 	wyeb "$SUFFIX" unset ""
 	wyeb "$SUFFIX" set script
-	wyeb "$SUFFIX" jscallback "`cat .foo.js`" "sh -c 'echo \$JSRESULT'"
+	wyeb "$SUFFIX" jscallback "`cat foo.js`" "sh -c 'echo \$JSRESULT'"
 	wyeb "$SUFFIX" set "$CURRENTSET"
 The set:script in the conf disables java script in default. so have to change it.
 
