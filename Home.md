@@ -52,3 +52,7 @@ Then copy files from renamed dir to created menu dir if you've added files.
 3. main.conf > set; > linkformat=\[!\[](%s) %.40s](%s)
 4. main.conf > set; > linkdata=ftu
 5. bookmark pages
+
+### Range Mode
+tohintrange accepts enter key just after start of range settle. So hintrangemax of the
+set and it make less type.
