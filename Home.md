@@ -35,8 +35,8 @@ So you don't have to install wyeb.
 
 ### Updating
 main.conf's keys are added often when wyeb is updated.
-Basicary lacking keys are not a problem,
-though if you want to use new keys following steps are usefull.
+Basicary lacking keys are not a problem though
+if you want to use new keys, following steps are usefull.
 Open a wyeb's window and open conf dir.
 Rename/remove main.conf and click the wyeb's window.
 Then main.conf being added new keys will be created.
