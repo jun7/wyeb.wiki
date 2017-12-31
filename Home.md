@@ -55,3 +55,9 @@ Then copy files from renamed dir to created menu dir if you've added files.
 ### Range Mode
 tohintrange accepts enter key just after start of range settle. So hintrangemax of the
 set and it make less type.
+
+### Hinting
+The hinting is looks random because there are 3 type of hinting.
+1. tohint and hackedhint4js: searches clickable elms by area and makes pure click event.
+2. tohint: searches clickable tags and sends click event of html.
+3. others: searches uri of tags which selected by type (e.g. tohintopen/new/back searches only a and area tags) and dl/callback/opens the uri.
