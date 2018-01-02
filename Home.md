@@ -59,7 +59,7 @@ set and it make less type.
 ### Hinting
 The hinting looks random because there are 3 types of hinting.
 1. tohint and hackedhint4js: searches clickable elms by area and makes pure click event.
-2. tohint: searches clickable tags and sends click event of html.
+2. tohint: searches clickable tags and makes click event of html(DOM).
 3. others: searches uri of tags which selected by type (e.g. tohintopen/new/back searches only a and area tags) and dl/callback/opens the uri.
 
 ### URI strings
