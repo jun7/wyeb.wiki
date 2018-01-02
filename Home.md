@@ -52,7 +52,7 @@ Then copy files from renamed dir to created menu dir if you've added files.
 4. main.conf > set; > linkdata=ftu
 5. bookmark pages
 
-### Range Mode
+### Range Hinting
 tohintrange accepts enter key just after start of range settled. So hintrangemax of the
 set and it make less type.
 
@@ -65,3 +65,6 @@ The hinting looks random because there are 3 types of hinting.
 ### URI strings
 If you want to see current URI not truncated, Just type **O** or **W**.
 **O** and **W** also show focused element's URI if it was.
+
+### Tab in hint mode
+In hint mode, **tab** key makes focus at first element of hinted. if you don't want its large range, use range hint.
