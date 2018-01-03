@@ -68,3 +68,7 @@ If you want to see current URI not truncated, Just type **O** or **W**.
 
 ### Tab in hint mode
 In hint mode, **tab** key makes focus at first element of hinted. if you don't want its large range, use the range hinting.
+
+### A trick for the main page
+markdown(discount) treats text in tags as text. So `<div>[link](URI)</div>` outputs `[link](URI)`
+but `<div><div>[link](URI)</div>` outputs `link` as a link, I don't know why though.
