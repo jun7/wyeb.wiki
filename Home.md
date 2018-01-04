@@ -72,3 +72,6 @@ In hint mode, **tab** key makes focus at first element of hinted. if you don't w
 ### A trick for the main page
 markdown(discount) treats texts in tags as texts. So `<div>[link](URI)</div>` outputs `[link](URI)`
 but `<div><div>[link](URI)</div>` outputs `link` as a link, I don't know why though.
+
+### Short cut keys(mnemonics) of the context-menu
+If you made a menu file with underscore in its name, the char following the underscore becames a access key.
