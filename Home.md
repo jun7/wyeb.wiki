@@ -17,7 +17,7 @@ and Following command means use the I'm Feeling Lucky
 
 Since the Adblock Extension takes boot time, using other suffix for
 quich searching is good idea. The `reldomaindataonly` of the conf
-is enough for the purpose.
+ for adblock is enough for the purpose.
 
 
 ### http_proxy
