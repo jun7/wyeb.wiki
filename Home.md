@@ -1,5 +1,6 @@
 # tips
 
+### Quick Search
 Adding following command to menu makes quick search / open of selected
 text
 
@@ -9,6 +10,14 @@ Also 'newselection' accepts values of the search section of the conf.
 Following command means search selection text in urban dictionary
 
 	wyeb newselection u
+
+and Following command means use the I'm Feeling Lucky
+
+	wyeb newselection f
+
+Since the Adblock Extension takes boot time, using other suffix for
+quich searching is good idea. The `reldomaindataonly` of the conf
+is enough for the purpose.
 
 
 ### http_proxy
