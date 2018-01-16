@@ -39,7 +39,7 @@ The set:script in the conf disables java script in default. so have to change it
 	make
 	...
 
-this searches the extention ext.so in current working directory.
+this searches the extention ext.so in same directory of wyeb binary.
 So you don't have to install wyeb.
 
 ### Updating
