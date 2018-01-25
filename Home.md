@@ -16,7 +16,7 @@ and Following command means use the I'm Feeling Lucky
 	wyeb newselection f
 
 Since the Adblock Extension takes boot time, using other suffix for
-quich searching is good idea. The `reldomaindataonly` of the conf
+quick searching is good idea. The `reldomaindataonly` of the conf
  for adblock is enough for the purpose.
 
 
