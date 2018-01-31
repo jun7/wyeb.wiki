@@ -28,9 +28,9 @@ If you want change it par process.
 
 ### jscallback
 
-	wyeb // set2 script
+	wyeb // setstack script
 	wyeb // jscallback "`cat foo.js`" 'sh -c "echo $JSRESULT"'
-	wyeb // set2 "$CURRENTSET"
+	wyeb // setstack ""
 The set:script in the conf disables java script in default. so have to change it.
 
 ### debug
