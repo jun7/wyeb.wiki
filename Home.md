@@ -1,7 +1,7 @@
 # tips
 
 ### Quick Search
-Adding following command to menu makes quick search / open of selected
+Adding following command to menus or lanchers makes quick search / open of selected
 text
 
 	wyeb newselection ""
