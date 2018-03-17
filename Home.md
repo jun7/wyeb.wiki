@@ -53,7 +53,7 @@ Then main.conf being added new keys will be created.
 Rename the menudir. Right click the wyeb's window.
 Then copy files from renamed dir to created menu dir if you've added files.
 
-### How to enable Icon of links of the main page
+### How to enable Icons of links of the main page
 1. main.conf > boot > enablefavicon=true
 2. reboot the wyeb
 3. main.conf > set; > linkformat=\[!\[](%s) %.40s](%s)
