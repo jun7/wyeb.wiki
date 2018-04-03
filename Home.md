@@ -11,7 +11,7 @@ Following command means search selection text in urban dictionary
 
 	wyeb newselection u
 
-and Following command means use the I'm Feeling Lucky
+and following command means use the I'm Feeling Lucky
 
 	wyeb newselection f
 
@@ -87,3 +87,23 @@ If you made a menu file with underscore in its name, the char following the unde
 ### Viewing Page Source
 
 	wyeb // sourcecallback "sh -c 'tee \"$DLDIR/src.html\" && mimeopen -n \"$DLDIR/src.html\"'"
+
+### Bookmarks of outer processes
+
+You can make bookmarks openning outer processes on wyeb:main
+
+mainpage.md
+
+	[foo](wyeb:dummy/foo/arg)
+
+main.conf
+
+	[uri:^wyeb:dummy/foo]
+	onloadmenu=.foo
+
+menu/.foo
+
+	wyeb // back ""
+	foo "${URI:15}"
+
+
