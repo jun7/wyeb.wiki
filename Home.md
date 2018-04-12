@@ -109,5 +109,5 @@ menu/.foo
 
 ### CSS Memo
 
-	sh -c 'echo "a[href=\"$LINK_OR_URI\"] {background-color: gray !important; color: dimgray !important;}" >> $CONFDIR/user.css'
+	sh -c 'echo "a[href^=\"$LINK_OR_URI\"] {color: gray !important;}" >> $CONFDIR/user.css'
 	wyeb // showmsg dimmed\ $LINK_OR_URI
