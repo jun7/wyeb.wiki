@@ -121,6 +121,6 @@ Selection of the entry is available even while it hides.
 So just use context-menu > editLabelOrTitle on a links to select a part.
 
 
-### Right-click by hinting
+### Right-click by the hinting
 
 topointerright(Ctrl + p) and tohint(f)
