@@ -49,6 +49,8 @@ Open a wyeb's window and open conf dir.
 Rename/remove main.conf and click the wyeb's window.
 Then main.conf being added new keys will be created.
 
+Though search, raw, set:\* and uri:\* sections are not added. 
+
 #### for menu dir
 Rename the menudir. Right click the wyeb's window.
 Then copy files from renamed dir to created menu dir if you've added files.
