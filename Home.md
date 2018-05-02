@@ -98,13 +98,8 @@ mainpage.md
 
 main.conf
 
-	[uri:^wyeb:dummy/foo]
-	onloadmenu=.foo
-
-menu/.foo
-
-	wyeb // back ""
-	foo "${URI:15}"
+	[uri:^wyeb:dummy/foo/]
+	handler=sh -c 'URI=%s && foo "${URI:15}"'
 
 
 ### CSS Memo
