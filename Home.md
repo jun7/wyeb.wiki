@@ -37,7 +37,7 @@ The set:script in the conf disables java script in default. so have to change it
 
 	export DEBUG=1
 	make
-	...
+	./wyeb
 
 This searches the extention ext.so in current working directory.
 
