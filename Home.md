@@ -90,7 +90,7 @@ markdown(discount) treats text in tags as text. So `<div>[link](URI)</div>` outp
 but `<div><div>[link](URI)</div>` outputs `link` as a link, I don't know why though.
 
 ### Short cut keys(mnemonics) of the context-menu
-If you made a menu file with underscore in its name, the char following the underscore becames a access key.
+If you made a menu item file with underscore in its name, the char following the underscore becames a access key.
 
 ### Viewing Page Source
 
