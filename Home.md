@@ -4,6 +4,7 @@
 
 wyeb's default is false because it is lighter and faster especially when you use wyebadblock.
 But make sure all webkit2gtk browsers I checked set it true because probably it is not stable.
+Even me half of my suffixs are set true.
 
 ### Quick Search
 Adding following command to menus or lanchers of your DE makes quick search / open of selected
