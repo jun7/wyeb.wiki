@@ -92,10 +92,6 @@ but `<div><div>[link](URI)</div>` outputs `link` as a link, I don't know why tho
 ### Short cut keys(mnemonics) of the context-menu
 If you made a menu item file with underscore in its name, the char following the underscore becames a access key.
 
-### Viewing Page Source
-
-	wyeb // sourcecallback "sh -c 'tee \"$DLDIR/src.html\" && mimeopen -n \"$DLDIR/src.html\"'"
-
 ### Bookmarks of outer processes
 
 You can make bookmarks openning outer processes on wyeb:main
