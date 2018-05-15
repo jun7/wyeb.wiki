@@ -43,27 +43,23 @@ The set:script in the conf disables java script in default. so have to change it
 .navnext.js : most part is from  the dwb page of the arch's wiki
 ```
 (function(){
-var e=document.querySelector("[rel='next']");
-if(e){
+if(e=document.querySelector("[rel='next']")){
 	location=e.href;
 	return "Next rel"
-}else{
-	var f=document.getElementsByTagName("a");
-	var i=f.length;
-	while((e=f[--i])){
-		if(e.text.search(
-			/(\bnext\b|^>$|^(>>|»)$|^(>|»)|(>|»)$|^(?!learn)\bmore\b)/i
-		)>-1){
-			e.style.color="red";
-			e.focus();
-			location=e.href;
-			return "Next elm found";
-		}
-	}
-	location=location.href.replace(/(\d+)([^\/\d]*|\/)$/,
-		function(a,b,c){return ++b+c})
-	return "Try next uri";
 }
+var f=document.getElementsByTagName("a");
+var i=f.length;
+while((e=f[--i])) if(e.text.search(
+	/(\bnext\b|^>$|^(>>|»)$|^(>|»)|(>|»)$|^(?!learn)\bmore\b)/i
+)>-1){
+	e.style.color="red";
+	e.focus();
+	location=e.href;
+	return "Next elm";
+}
+location=location.href.replace(/(\d+)([^\/\d]*|\/)$/,
+	function(a,b,c){return ++b+c})
+return "Next uri";
 })();
 ```
 
