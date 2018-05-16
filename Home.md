@@ -141,7 +141,7 @@ or a::before
 
 ### Searching a part of a link label
 
-Selection of the entry is available even while it hides.
+Selection of the entry is available even while it hidden.
 So just use context-menu > editLabelOrTitle on a links to select a part.
 
 
