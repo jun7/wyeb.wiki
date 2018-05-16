@@ -148,3 +148,7 @@ So just use context-menu > editLabelOrTitle on a links to select a part.
 ### Right-click by the hinting
 
 topointerright(Ctrl + p) and tohint(f)
+
+### ctrl-w on the entry
+
+It stops even by /. So if you want go parent path, shift-o + ctrl-w + enter
