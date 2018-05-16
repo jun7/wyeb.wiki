@@ -127,8 +127,8 @@ mainpage.md
 
 main.conf
 
-	[uri:^wyeb:dummy/foo/]
-	handler=sh -c 'URI=%s && foo "${URI:15}"'
+	[uri:^wyeb:dummy/foo/(.*)]
+	handler=foo %s
 
 
 ### CSS Memo
