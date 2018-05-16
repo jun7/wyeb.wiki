@@ -31,7 +31,7 @@ If you want change it par process.
 	sh -c 'http_proxy=http://foo:9999/ wyeb'
 
 
-### jscallback
+### Java Script
 
 For example, fast-forward
 
