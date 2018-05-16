@@ -152,3 +152,8 @@ topointerright(Ctrl + p) and tohint(f)
 ### ctrl-w on the entry
 
 It stops even by /. So if you want go parent path, shift-o + ctrl-w + enter
+
+### Selectiong text by keys
+
+The pointer mode's click is separated press and release. So press spece key
+and move pointer.
