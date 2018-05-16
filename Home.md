@@ -142,7 +142,7 @@ or a::before
 ### Searching a part of a link label
 
 Selection of the entry is available even while it hidden.
-So just use context-menu > editLabelOrTitle on a links to select a part.
+So just use context-menu > editLabelOrTitle on a link to select a part.
 
 
 ### Right-click by the hinting
