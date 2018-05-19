@@ -2,7 +2,7 @@
 
 ### multiwebprocs of the conf
 
-wyeb's default is false because it is lighter and faster especially when you are using wyebadblock.
+wyeb's default is false because it is lighter and faster.
 But make sure all webkit2gtk browsers I checked set it true because probably it is not stable.
 
 ### Quick Search
