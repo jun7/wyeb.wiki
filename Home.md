@@ -38,7 +38,7 @@ For example, fast-forward
 	wyeb // setstack script
 	wyeb // jscallback "`cat .navnext.js`" 'sh -c "wyeb // showmsg \"$RESULT\""'
 	wyeb // setstack ""
-The set:script in the conf disables java script in default. so have to change it.
+Make sure the enable-javascript of the set:script is true.
 
 .navnext.js : most part is from  the dwb page of the arch's wiki
 ```
