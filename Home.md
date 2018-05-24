@@ -24,6 +24,11 @@ Since the Adblock Extension takes boot time, using other suffix for
 quick searching is good idea. The `reldomaindataonly` of the conf
  for adblock is enough for the purpose.
 
+### 'set:'
+
+You can add The setting 'set:' and it can be swiched by set/set2/setstack
+actions.
+
 
 ### http_proxy
 If you want change it par process.
