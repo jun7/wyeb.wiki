@@ -33,7 +33,7 @@ actions.
 ### http_proxy
 If you want change it par process.
 
-	sh -c 'http_proxy=http://foo:9999/ wyeb'
+	env http_proxy=http://foo:9999/ wyeb
 
 
 ### Java Script
