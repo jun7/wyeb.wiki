@@ -55,7 +55,7 @@ if(e=document.querySelector("[rel='next']")){
 var f=document.getElementsByTagName("a");
 var i=f.length;
 while((e=f[--i])) if(e.text.search(
-	/(\bnext\b|^>$|^(>>|»)$|^(>|»)|(>|»)$|^(?!learn)\bmore\b)/i
+	/(\bnext\b|^>$|^(>>|»)$|^(>|»)|(>|»)$|^more$)/i
 )>-1){
 	e.style.color="red";
 	e.focus();
