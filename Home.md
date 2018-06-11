@@ -91,12 +91,14 @@ Though search, raw, set:\* and uri:\* sections are not added.
 Rename the menudir. Right click the wyeb's window.
 Then copy files from renamed dir to created menu dir if you've added files.
 
-### How to enable Icons of links of the main page
-1. main.conf > boot > enablefavicon=true
-2. reboot the wyeb
-3. main.conf > set; > linkformat=\[!\[](%s) %.40s](%s)
-4. main.conf > set; > linkdata=ftu
-5. bookmark pages
+### Icons of links of the main page
+See the set:image
+
+And there is 3 types of icon image uri.
+
+- wyeb:F      : converted automatically to wyeb:f/uri
+- wyeb:f/*uri*  : returns visited pages favicon
+- wyeb:i/*name* : returns desktop themes icon.
 
 ### Range Hinting
 tohintrange accepts enter key just after start of range settled. So hintrangemax of the
