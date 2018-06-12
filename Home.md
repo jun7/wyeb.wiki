@@ -94,7 +94,7 @@ Then copy files from renamed dir to created menu dir if you've added files.
 ### Icons of links of the main page
 See the set:image
 
-And there are 3 types of uri for icon image.
+And there are 3 types of URIs for icon images.
 
 - wyeb:F        : converted automatically to wyeb:f/uri
 - wyeb:f/*uri*  : returns visited pages' favicon
