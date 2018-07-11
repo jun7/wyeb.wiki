@@ -14,7 +14,7 @@
 
 		modes
 
-	- funcs for action
+	- funcs for actions
 
 		called by _run
 
