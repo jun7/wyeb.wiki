@@ -12,7 +12,7 @@
 	- conf
 	- context
 
-		manage mode
+		modes
 
 	- funcs for action
 
