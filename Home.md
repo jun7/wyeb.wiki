@@ -41,7 +41,7 @@ If you want change it par process.
 For example, fast-forward
 
 	wyeb // setstack script
-	wyeb // jscallback "`cat .navnext.js`" 'sh -c "wyeb // showmsg \"$RESULT\""'
+	wyeb // shjs "`cat .navnext.js`" 'wyeb // showmsg "$RESULT"'
 	wyeb // setstack ""
 Make sure the enable-javascript of the set:script is true.
 
