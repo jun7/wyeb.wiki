@@ -164,3 +164,7 @@ It stops even by /. So if you want go parent path, shift-o + ctrl-w + enter
 
 The pointer mode's click is separated press and release. So press spece key
 and move pointer.
+
+### Scroll and right click on winlist
+
+You can see full size image of pages. Also right click closes it.
