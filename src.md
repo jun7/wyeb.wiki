@@ -4,7 +4,7 @@
 
 - general.c
 
-	shared ext and main side
+	conf and ipc. shared by ext and main side.
 
 - main.c
 
