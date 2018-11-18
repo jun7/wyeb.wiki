@@ -79,7 +79,7 @@ This searches the extention ext.so in current working directory.
 
 ### Updating
 main.conf's keys are added often when wyeb is updated.
-Basicary lacking keys are not a problem though
+Basicary lacking keys is not a problem though
 if you want to use new keys, following steps are usefull.
 Open a wyeb's window and open conf dir.
 Rename/remove main.conf and click the wyeb's window.
