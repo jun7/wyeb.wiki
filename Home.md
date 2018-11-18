@@ -97,8 +97,8 @@ See the set:image
 And there are 3 types of URIs for icon images.
 
 - wyeb:F        : converted automatically to wyeb:f/uri
-- wyeb:f/*uri*  : returns visited pages' favicon
-- wyeb:i/*name* : returns desktop themes' icon.
+- wyeb:f/*uri*  : returns a visited page's favicon
+- wyeb:i/*name* : returns a desktop theme's icon.
 
 ### Range Hinting
 tohintrange accepts enter key just after start of range settled. So hintrangemax of the
