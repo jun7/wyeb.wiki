@@ -23,11 +23,11 @@ and following command means use the I'm Feeling Lucky
 
 Since the Adblock Extension takes boot time, using other suffix for
 quick searching is good idea. The `reldomaindataonly` of the conf
- for adblock is enough for the purpose.
+ for adblock is enough for that purpose.
 
-### 'set:'
+### 'set:*'
 
-You can add The setting 'set:' and it can be swiched by set/set2/setstack
+You can add The setting 'set:*' and it can be swiched by set/set2/setstack
 actions.
 
 
