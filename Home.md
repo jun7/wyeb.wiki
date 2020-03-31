@@ -172,4 +172,4 @@ Scroll zooms the thumbs to a full size image of a page. Also right click closes 
 
 ### Remove a link of the mainpage by a context menu
 
-`cat ../mainpage.md | grep -v "($LINK_OR_URI)$" > ../mainpage.md.temp && mv ../mainpage.md.temp ../mainpage.md`
+`cd "$CONFDIR" && cat mainpage.md | grep -v "($LINK_OR_URI)$" > mainpage.md.temp && mv mainpage.md.temp mainpage.md`
