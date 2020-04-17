@@ -1,11 +1,5 @@
 # tips
 
-### multiwebprocs of the conf
-
-~~wyeb's default is false~~ because it is lighter and faster.
-But make sure all webkit2gtk browsers I checked set it true because probably it is not stable.
-
-
 ### Quick Search
 Adding following command to menus or lanchers of your DE makes quick search / open of selected
 text
