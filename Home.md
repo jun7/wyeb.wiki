@@ -166,6 +166,8 @@ Scroll zooms the thumbs to a full size image of a page. Also right click closes 
 
 ### Removing a link in the mainpage.md
 
-`cd "$CONFDIR" && mv mainpage.md mainpage.md.bak && grep -v "($LINK_OR_URI)$" mainpage.md.bak > mainpage.md`
+```
+cd "$CONFDIR" && mv mainpage.md mainpage.md.bak && grep -v "($LINK_OR_URI)$" mainpage.md.bak > mainpage.md
+```
 
 Save above menu item to sub dir in the menu is good for miss click. 
