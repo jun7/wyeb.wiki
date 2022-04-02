@@ -39,3 +39,4 @@
 
 	- main
 
+wyeb avoids pre declaration. so basically lower functions call uppers.
