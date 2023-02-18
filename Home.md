@@ -171,3 +171,6 @@ cd "$CONFDIR" && mv mainpage.md mainpage.md.bak && grep -v "($LINK_OR_URI)$" mai
 ```
 
 Save above menu item to sub dir in the menu is good for miss click. 
+
+### Rocker Gestures
+Rocker gestures on drag and drop items works when you release the buttons severally.
